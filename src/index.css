@@ -1,0 +1,117 @@
+body {
+  margin: 0;
+  padding: 40px;
+  background: #66ccff;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+#container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.todoListMain {
+  width: 500px;
+}
+
+.todoListMain .header {
+  background: #ffffff;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+.todoListMain .header h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.todoListMain .header form {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.todoListMain .header input {
+  flex: 1;
+  padding: 12px;
+  font-size: 16px;
+  border: 2px solid #ddd;
+  border-radius: 5px;
+  outline: none;
+}
+
+.todoListMain .header input:focus {
+  border-color: #0066ff;
+}
+
+.todoListMain .header button {
+  padding: 12px 20px;
+  background: #0066ff;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.todoListMain .header button:hover {
+  background: #003399;
+}
+
+.todoListMain .theList {
+  list-style: none;
+  padding: 0;
+  margin-top: 20px;
+}
+
+.todoListMain .theList li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: rgba(255, 255, 255, 0.8);
+  padding: 12px 15px;
+  margin-bottom: 12px;
+  border-radius: 6px;
+  transition: 0.3s;
+}
+
+.todoListMain .theList li:hover {
+  background: #ffe5ec;
+}
+
+.todoListMain .theList li span {
+  flex: 1;
+  font-size: 17px;
+  color: #333;
+}
+
+.editBtn {
+  background: #ffc107;
+  color: #000;
+  border: none;
+  padding: 8px 14px;
+  margin-left: 10px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.editBtn:hover {
+  background: #e0a800;
+}
+
+.deleteBtn {
+  background: #dc3545;
+  color: #fff;
+  border: none;
+  padding: 8px 14px;
+  margin-left: 10px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.deleteBtn:hover {
+  background: #b52b3a;
+}
